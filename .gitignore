@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/techvibe.db
+data/techvibe.db-wal
+data/techvibe.db-shm
+data/uploads/
+data/export/
+data/.secret_key
+
+# Residuos de Syncthing / copias de seguridad
+*.bak
+*.sync-conflict-*

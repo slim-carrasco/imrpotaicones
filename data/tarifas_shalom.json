@@ -1,0 +1,26 @@
+{
+ "rutas": {
+  "29>209>terrestre": {
+   "peso": 0.7,
+   "volumen": 160,
+   "caja_aerea": 0,
+   "sobre": 8,
+   "cajapaquetexxs": 8,
+   "cajapaquetexs": 10,
+   "cajapaquetes": 12,
+   "cajapaquetem": 13,
+   "cajapaquetel": 16
+  },
+  "29>209>aereo": {
+   "peso": 0,
+   "volumen": 0,
+   "caja_aerea": 0.3,
+   "sobre": 12,
+   "cajapaquetexxs": 12,
+   "cajapaquetexs": 14,
+   "cajapaquetes": 18,
+   "cajapaquetem": 35,
+   "cajapaquetel": 35
+  }
+ }
+}
